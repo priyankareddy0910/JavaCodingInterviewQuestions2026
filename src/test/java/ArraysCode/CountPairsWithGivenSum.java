@@ -17,6 +17,7 @@ public class CountPairsWithGivenSum {
 					
 					count++;
 					 System.out.println("Pair found at indices: " + i + " and " + j);
+					System.out.println("Pair found: " + a[i] + ", " + a[j]);
 					
 					
 				}

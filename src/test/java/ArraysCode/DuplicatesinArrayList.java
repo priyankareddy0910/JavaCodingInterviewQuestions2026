@@ -16,6 +16,8 @@ public class DuplicatesinArrayList {
         list.add("apple");
         list.add("banana");
         list.add("orange");
+		list.add("orange");
+
         
        
        for(int i=0;i<list.size();i++) {

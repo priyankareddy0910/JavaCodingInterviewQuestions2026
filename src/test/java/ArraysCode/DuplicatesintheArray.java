@@ -14,7 +14,7 @@ class DuplicatesintheArray {
 	 
 	 Set  newobj = new HashSet();
 	 
-	 for(int i=0;i<a.length;i++) {
+	 for(int i=0;i<a.length-1;i++) {
 		 
 		 if(newobj.add(a[i])==false) {
 			 

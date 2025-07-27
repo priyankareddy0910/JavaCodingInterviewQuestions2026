@@ -8,7 +8,7 @@ public class ArraySorttheNames {
 		// TODO Auto-generated method stub
 		
 
-		String name[]={"BANANA","APPLE","PINEAPPLE","MANGO","KIWI"};
+		String name[]={"BANANA","APPLE","AVAKADO","PINEAPPLE","MANGO","KIWI"};
 		int n = name.length; //array length=5
 
 		String tmp;
@@ -23,10 +23,6 @@ public class ArraySorttheNames {
 		        }
 		    }
 		}
-		
-
-
-	
 		System.out.println(Arrays.toString(name));
 		
 	}
