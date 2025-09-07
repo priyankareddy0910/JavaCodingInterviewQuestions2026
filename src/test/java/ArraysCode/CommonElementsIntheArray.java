@@ -12,16 +12,12 @@ public class CommonElementsIntheArray {
 		
 		int [] b= {1,8,3,9,8,9,10};
 		
-		
 		HashSet newobj = new HashSet();
 		
 		for(int k:a) {
 			
 			newobj.add(k);
-			
-			
 		}
-		
 		HashSet newobj1 = new HashSet();
 		
               for(int j:b) {
@@ -29,6 +25,8 @@ public class CommonElementsIntheArray {
 			if(newobj.contains(j)) {
 				
 				newobj1.add(j);
+				
+				
 				
 			}
 			
@@ -68,9 +66,6 @@ public class CommonElementsIntheArray {
       		
       		
       		System.out.println(unique);
-		
-		
-		
 		//2nd type:
 		
 		/*int [] b= {1,8,3,9,8,9,10};

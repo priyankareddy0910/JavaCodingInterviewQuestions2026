@@ -14,7 +14,7 @@ public class CalculatesTheNumberintheString {
 		
 		for(int i=0;i<a.length;i++) {
 			
-			if(Character.isDigit(a[i])) {
+			if(Character.isDigit(a[i])) {//boolean
 				
 				int k =Character.getNumericValue(a[i]);
 				

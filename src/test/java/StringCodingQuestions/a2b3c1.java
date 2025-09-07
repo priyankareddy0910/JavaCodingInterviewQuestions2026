@@ -7,12 +7,11 @@ import java.util.HashMap;
 
 public class a2b3c1 {
 	
-	
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 
-		String s ="aabbbc";
+		String s ="aabbbc"; //a:2b:3c:1
 		
 		char [] a =s.toCharArray();	
 		

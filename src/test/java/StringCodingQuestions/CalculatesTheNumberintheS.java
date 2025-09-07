@@ -9,11 +9,15 @@ public class CalculatesTheNumberintheS {
 		
 		String  rev="";
 		
+		String p=s.replaceAll(" ", "");
+		
+		System.out.println(p);
+		
 		for(int i=0;i<s.length();i++) {
 			
 			if(s.charAt(i)!=' ') {
 				
-				rev=rev+s.charAt(i);
+				rev=rev+s.charAt(i); //
 			}
 			
 			
@@ -29,7 +33,7 @@ public class CalculatesTheNumberintheS {
 			
 			if(Character.isDigit(k.charAt(i))) {
 				
-				int j = Character.getNumericValue(k.charAt(i));
+				int j = Character.getNumericValue(k.charAt(i));//3
 				
 				sum=sum+j;
 				

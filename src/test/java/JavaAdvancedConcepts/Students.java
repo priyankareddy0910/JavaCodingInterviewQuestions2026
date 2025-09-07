@@ -29,9 +29,15 @@ public class Students implements Comparable{
 	
 	// here we have to compare -- 
 
-	public int compareTo(Student o) {
+	public Students compareTo(Student o) {
 		// TODO Auto-generated method stub
-		return this.;
+		return this;
+	}
+
+	@Override
+	public int compareTo(Object o) {
+		// TODO Auto-generated method stub
+		return 0;
 	}
 	
 	

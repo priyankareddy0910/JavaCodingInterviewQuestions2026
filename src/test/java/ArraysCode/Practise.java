@@ -1,50 +1,98 @@
 package ArraysCode;
 
-import java.io.FileInputStream;
-import java.io.FileNotFoundException;
-import java.io.IOException;
-import java.net.HttpURLConnection;
-import java.net.URL;
-import java.time.Duration;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Map.Entry;
-import java.util.*;
+import org.apache.http.impl.client.SystemDefaultCredentialsProvider;
+import org.openqa.selenium.support.PageFactory;
 
-import org.openqa.selenium.By;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
-import org.openqa.selenium.chrome.ChromeDriver;
-
-public  class Practise {
+public  class Practise  {
 	
-	
-	Practise(){
-		System.out.println("parent cons");
-		
-	}
+	static int s;
 	
 	{
 		
-		System.out.println("parent blocks");
+		int j=10;
+		System.out.println("instance blocks");
 	}
-	
 	static {
 		
-		System.out.println("parent blocks");
+		s=10;
+		int k=10;
+		m2();
+		System.out.println("configurations set up");
+		System.out.println(k);
+	}
+
+	Practise(int a){
+		
+		System.out.println("parm cons");		
 	}
 	
+	void m1() {
+
+		System.out.println("instance method");
+	}
 	
-	public static void main(String[] args) {//method
-	
+	static void m2() {
+		
+		System.out.println("static method");
 		
 	}
 	
+	Practise(){
+		
+		System.out.println("cons");
+	}
 	
-}
+
+public static void main(String[] args) {
+	    	
+	Practise newobj = new Practise();
+	
+	newobj.m1();
+	
+	Practise.m2();
+	
+	
+	    
+	    	
+	    	
+	    	
+
+	    	//Practise newobj1 = new Practise(10,20);
+	    	
+	    	
+	    	
+	    
+
+	    	
+	    	
+	    
+	    	
+	    	
+	    	
+	    	
+	    	
+	    	
+
+	    	
+	    	
+	    	
+	    	
+	    }
+	}
+	 
+	  
+	
+	 
+	  
+	  
+	
+	
+	  
+	  
+	  
+	  
+	  
+	 
 
 		
 		

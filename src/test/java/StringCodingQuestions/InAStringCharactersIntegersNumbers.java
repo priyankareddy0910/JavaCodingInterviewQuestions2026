@@ -16,7 +16,7 @@ public class InAStringCharactersIntegersNumbers {
 		for(int i=0;i<s.length();i++) {
 			if(Character.isDigit(s.charAt(i))) {
 				int num = Character.getNumericValue(s.charAt(i));
-				newobj.append(num);
+				newobj.append(num); //priyanka
 				
 				}else if(Character.isAlphabetic(s.charAt(i))) {
 				charac.append(s.charAt(i));

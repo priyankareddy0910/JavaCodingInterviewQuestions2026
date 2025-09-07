@@ -3,31 +3,33 @@ package ArraysCode;
 import java.io.IOException;
 import java.util.HashSet;
 import java.util.Set;
+import java.util.TreeSet;
 
 class DuplicatesintheArray {
 	
 
 	 public static void main(String[] args) {
 		  
-	 int [] a= {5,10,2,3,3,4,5,6,5};
+	 int [] a= {10,2,2,3}; // //2,5,10 
 	 
-	 
-	 Set  newobj = new HashSet();
-	 
-	 for(int i=0;i<a.length;i++) {
-		 
-		 if(newobj.add(a[i])==false) {
-			 
-			 System.out.println(a[i]);
-			 
-		 }
-		 
+	Set newobj =new TreeSet(); // doe snot allow duplicates
+	
+	
+	for(int i=0;i<a.length;i++) {
 		
-			 
+		if(newobj.add(a[i])==false) {
 			
+			System.out.println(a[i]);
+			
+			
+		}
+		
+		
+	}
+	
+	
 			 
-		 }
-		 
+		
 		 
 	 }
 	 
@@ -41,9 +43,19 @@ class DuplicatesintheArray {
 
 
 
-/** int [] a= {5,10,2,3,4,5,6,3};
 
-int sum=0;
+
+
+
+
+
+
+
+
+
+
+
+/** int [] a= {5,10,2,3,4,5,6,3};
 
 for(int i=0;i<a.length;i++) {
 	 

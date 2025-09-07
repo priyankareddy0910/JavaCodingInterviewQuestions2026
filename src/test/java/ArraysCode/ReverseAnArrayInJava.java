@@ -7,25 +7,23 @@ public class ReverseAnArrayInJava {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		
-		int [] a = {1,2,3};
+		int [] a = {1,2,3}; // 3-1=2
 		
-		int i=0 , j=a.length-1, temp;
+		//3,2,1
+	
+		int j=a.length-1; int i=0; int temp; 
 		
-		
-		while(i<j) {
+		while(i<j) { //true //0<2  1<1
 			
-			temp =a[i];
+			temp=a[i]; //1
 			
-			a[i]=a[j];
+			a[i]=a[j]; //3
 			
-			a[j]=temp;
-			
+			a[j]=temp; //1
 			
 			i++;
-			
 			j--;
 			
-				
 			
 		}
 		

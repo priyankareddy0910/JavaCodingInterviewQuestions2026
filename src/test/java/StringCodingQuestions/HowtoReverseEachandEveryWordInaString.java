@@ -11,7 +11,7 @@ public class HowtoReverseEachandEveryWordInaString {
 		
 		String rev="";
 		
-		for(String k:a) {
+		for(String k:a) {	
 			
 			if(!k.equalsIgnoreCase("coding")) {
 				

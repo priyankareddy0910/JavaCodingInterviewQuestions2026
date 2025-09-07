@@ -3,7 +3,9 @@ package CodingQuestions;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
+import java.util.Iterator;
 import java.util.List;
+import java.util.Map;
 
 public class RemovethesecondlargestNumberintheHashMap {
 
@@ -38,8 +40,8 @@ public class RemovethesecondlargestNumberintheHashMap {
 	        // Print the updated HashMap
 	        System.out.println("HashMap after removing the second highest element: " + map);
 	    }
-	}
+	
 
 	}
 
-}
+

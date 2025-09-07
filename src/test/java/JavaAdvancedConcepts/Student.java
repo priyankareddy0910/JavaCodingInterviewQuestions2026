@@ -19,7 +19,7 @@ public class Student implements Comparable {
     	 return this.rollno + " " + this.name + " "
     	            + this.address;
     }
-    
+   
 
 	public int compareTo(Student o) {
 		// TODO Auto-generated method stub
@@ -48,6 +48,12 @@ public class Student implements Comparable {
 	        
 	
 	      }
+
+	@Override
+	public int compareTo(Object o) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
 	
 	// here we have to compare -- 
 
@@ -59,4 +65,3 @@ public class Student implements Comparable {
 }
 
 	
-}
